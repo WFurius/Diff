@@ -1,0 +1,20 @@
+{
+  "pasta_lol": "",
+  "riot_id": "",
+  "chave_riot": "",
+  "regiao": "americas",
+  "microfone": "",
+  "voz": "pt_BR-faber-medium",
+  "elo": "todos",
+  "lembrete_ouro": false,
+  "campeoes": [
+    "Malzahar",
+    "Veigar"
+  ],
+  "tom": "sério",
+  "sugerir_bans": true,
+  "painel_no_jogo": false,
+  "aviso_abates": false,
+  "aviso_dragao": false,
+  "aviso_gank": false
+}

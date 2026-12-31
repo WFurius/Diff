@@ -1,0 +1,2 @@
+0.34.2
+Menu mais fluido ao clicar rápido nas telas

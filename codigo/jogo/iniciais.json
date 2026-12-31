@@ -1,0 +1,21 @@
+{
+  "fonte": "League of Graphs, consultado em 27/12/2026, Platina ou acima, todas as regiões",
+  "patch": "16.24",
+  "confrontos": [
+    ["Veigar", "MIDDLE", "Annie", "MIDDLE", 45.5, 565],
+    ["Veigar", "MIDDLE", "Xerath", "MIDDLE", 45.7, 939],
+    ["Veigar", "MIDDLE", "Hwei", "MIDDLE", 46.2, 638],
+    ["Veigar", "MIDDLE", "Fizz", "MIDDLE", 46.3, 1429],
+    ["Veigar", "MIDDLE", "Zed", "MIDDLE", 46.7, 1416],
+    ["Veigar", "MIDDLE", "Vladimir", "MIDDLE", 47.3, 840],
+    ["Veigar", "MIDDLE", "Ahri", "MIDDLE", 47.3, 2364],
+    ["Veigar", "MIDDLE", "Katarina", "MIDDLE", 47.4, 1400],
+    ["Veigar", "MIDDLE", "Kassadin", "MIDDLE", 48.0, 612],
+    ["Veigar", "MIDDLE", "Locke", "MIDDLE", 48.4, 911],
+    ["Veigar", "MIDDLE", "Aurelion Sol", "MIDDLE", 48.4, 477],
+    ["Veigar", "MIDDLE", "Yone", "MIDDLE", 48.9, 1323],
+    ["Veigar", "MIDDLE", "LeBlanc", "MIDDLE", 48.9, 754],
+    ["Veigar", "MIDDLE", "Syndra", "MIDDLE", 49.3, 1183],
+    ["Veigar", "MIDDLE", "Talon", "MIDDLE", 49.3, 219]
+  ]
+}

@@ -1,2 +1,2 @@
-1.0
-Primeira versão do Diff novo: menu mais rápido e tutorial na primeira vez
+1.0.1
+O Diff agora usa o site novo, diff.app.br

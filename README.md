@@ -28,7 +28,7 @@ Coach de voz para League of Legends, em português do Brasil, para Windows. Ele 
 
 ---
 
-## ✨ Última atualização: v0.34.2, 31/12/2026
+## ✨ Última atualização: v1.0, 31/12/2026
 
 ### Voz
 | Novidade | O que faz |

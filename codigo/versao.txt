@@ -1,2 +1,2 @@
-0.34.2
-Menu mais fluido ao clicar rápido nas telas
+1.0
+Primeira versão do Diff novo: menu mais rápido e tutorial na primeira vez
